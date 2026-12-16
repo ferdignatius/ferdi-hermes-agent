@@ -1,0 +1,37 @@
+# Ignore everything by default
+*
+
+# Allow directory traversal
+!*/
+
+# Git configuration
+!/.gitignore
+!/.gitattributes
+!/README.md
+
+# Agent identity and instructions
+!/*/SOUL.md
+!/*/AGENTS.md
+
+# Agent skills
+!/*/skills/**
+
+# Explicitly exclude runtime and sensitive data
+**/.deleted/
+**/.curator_backups/
+**/.git/
+**/.env
+**/.env.*
+**/.hermes_history
+**/auth.json
+**/credentials*
+**/cache/
+**/cron/
+**/sessions/
+**/logs/
+**/memories/
+**/__pycache__/
+**/*.db
+**/*.db-*
+**/*.sqlite*
+**/*.log
